@@ -1,0 +1,239 @@
+/* ---------- Базовые настройки ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #ffffff;
+    --bg-alt: #f4f6fb;
+    --text: #1a1a1a;
+    --muted: #555;
+    --accent: #4f7cff;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+body.dark {
+    --bg: #121212;
+    --bg-alt: #1c1c1c;
+    --text: #f0f0f0;
+    --muted: #b0b0b0;
+    --accent: #7c9bff;
+    --card-bg: #1f1f1f;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Шапка ---------- */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--bg);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(6px);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav__link {
+    color: var(--muted);
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.nav__link:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.1);
+    border-color: var(--accent);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    padding: 100px 0;
+    text-align: center;
+    background: linear-gradient(135deg, var(--bg) 0%, var(--bg-alt) 100%);
+}
+
+.hero__title {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.hero__subtitle {
+    color: var(--muted);
+    font-size: 1.15rem;
+    margin-bottom: 32px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79, 124, 255, 0.4);
+    text-decoration: none;
+}
+
+/* ---------- Секции ---------- */
+.section {
+    padding: 80px 0;
+}
+
+.section--alt {
+    background: var(--bg-alt);
+}
+
+.section__title {
+    font-size: 2rem;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+/* ---------- Навыки ---------- */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    list-style: none;
+}
+
+.skill {
+    padding: 8px 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+.skill:hover {
+    background: var(--accent);
+    color: #fff;
+}
+
+/* ---------- Проекты ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card__title {
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+}
+
+.card__text {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+/* ---------- Подвал ---------- */
+.footer {
+    padding: 24px 0;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    font-size: 0.9rem;
+}
+
+/* ---------- Адаптив ---------- */
+max-width: 640px {
+                  .hero__title {
+
+
+                      font-size: 2rem;
+                  }
+                  .nav {
+                      display: none;
+                  }
+                  .section {
+                      padding: 50px 0;
+                  }
+              }
