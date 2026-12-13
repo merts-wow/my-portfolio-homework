@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Мерц Мария</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header__inner">
+        <a href="#" class="logo">Мария<span>.dev</span></a>
+        <nav class="nav">
+            <a href="#about" class="nav__link">Обо мне</a>
+            <a href="#skills" class="nav__link">Навыки</a>
+            <a href="#projects" class="nav__link">Проекты</a>
+            <a href="#contact" class="nav__link">Контакты</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" title="Сменить тему">🌙</button>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero__title">Привет, я <span class="accent">Мария</span></h1>
+            <p class="hero__subtitle">Начинающий веб-разработчик. Пишу на HTML, CSS и JavaScript.</p>
+            <a href="#projects" class="btn">Посмотреть проекты</a>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section__title">Обо мне</h2>
+            <p>Меня зовут Мария Мерц. Я учусь веб-разработке и создаю небольшие проекты — от простых лендингов до калькуляторов на JavaScript. Мне нравится превращать идеи в работающие интерфейсы.</p>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section section--alt">
+        <div class="container">
+            <h2 class="section__title">Навыки</h2>
+            <ul class="skills">
+                <li class="skill">HTML5</li>
+                <li class="skill">CSS3</li>
+                <li class="skill">JavaScript</li>
+                <li class="skill">Git / GitHub</li>
+                <li class="skill">Figma</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section__title">Проекты</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3 class="card__title">Калькулятор</h3>
+                    <p class="card__text">Простой калькулятор на чистом JS с поддержкой базовых операций.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card__title">To-Do список</h3>
+                    <p class="card__text">Приложение для задач с сохранением в localStorage.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card__title">Погода</h3>
+                    <p class="card__text">Виджет погоды с запросом к внешнему API.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section section--alt">
+        <div class="container">
+            <h2 class="section__title">Связаться со мной</h2>
+            <p>Почта: <a href="mailto:maria@example.com">maria@example.com</a></p>
+            <p>GitHub: <a href="https://github.com/username" target="_blank">github.com/username</a></p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© <span id="year"></span> Мерц Мария. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
