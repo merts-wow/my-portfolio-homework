@@ -1,5 +1,5 @@
 /* ---------- Базовые настройки ---------- */
-* {
+  {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -224,7 +224,7 @@ a:hover {
 }
 
 /* ---------- Адаптив ---------- */
-max-width: 640px {
+@media (max-width: 640px) {
                   .hero__title {
 
 
